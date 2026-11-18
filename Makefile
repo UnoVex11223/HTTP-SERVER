@@ -1,5 +1,5 @@
 CC = gcc
-CFLAGS = -std=c11 -D_POSIX_C_SOURCE=200809L -Wall -Wextra -g -Iinclude -fsanitize=address, undefined
+CFLAGS = -std=c11 -D_POSIX_C_SOURCE=200809L -Wall -Wextra -g -Iinclude -fsanitize=address,undefined
 LDFLAGS = -fsanitize=address,undefined
 
 .PHONY: all clean
